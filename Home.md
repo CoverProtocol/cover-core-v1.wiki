@@ -1,6 +1,6 @@
 Welcome to the cover-core-v1 wiki! Check [Cover Protocol](https://coverprotocol.com) for product paper, user guides, and claims guides. 
 
-Submit an issue if your question is not answered below.
+Submit an issue if your question is not answered below. (DM [@crypto_pumpkin](https://twitter.com/crypto_pumpkin) may speed it up.)
 
 
 # Tech FAQ
