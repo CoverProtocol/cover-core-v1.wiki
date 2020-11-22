@@ -1,5 +1,9 @@
-Welcome to the cover-core-v1 wiki!
+Welcome to the cover-core-v1 wiki! Check [Cover Protocol](https://coverprotocol.com) for product paper, user guides, and claims guides. 
 
+Submit an issue if your question is not answered below.
+
+
+# Tech FAQ
 ## How to calculate TVL for Cover Protocol?
 To calculate the TVL, you need to get all the cover vaults addresses. Check the vaults' collateral balances, convert them to your preferred currency, and sum them up. Note: DAI is the only collateral right now.
 * From the factory, [get all protocol addresses](https://github.com/CoverProtocol/cover-core-v1/blob/main/contracts/interfaces/IProtocolFactory.sol#L13)
